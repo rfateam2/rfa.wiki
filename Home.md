@@ -6,5 +6,24 @@
 - On your Ubuntu with LiClipce
   - go to ~/workspace or other dir with your projects
   - run code below
-    123
-    456
+
+`git clone https://github.com/rfateam2/rfa.git
+cd rfa
+git status
+
+On branch master
+Your branch is up-to-date with 'origin/master'.
+nothing to commit, working directory clean
+
+git branch -r #list all remote branches
+
+origin/HEAD -> origin/master
+origin/master
+origin/korvinca
+
+git checkout -b your_slack_nickname #create new local branch based on master
+Switched to a new branch your_slack_nickname
+
+
+
+git push origin your_slack_nickname #save your new branch to github`
