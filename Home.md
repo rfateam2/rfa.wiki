@@ -34,6 +34,9 @@ The best practice is running Python style guide checker like a pylint - https://
 # Push in rfateam2/rfa repository
 
 `git add -all` # or - `git add <file>`
+
 `git commit -m “message in commit”` 
+
 `git push origin your_slack_nickname`
+
 `git push origin your_slack_nickname` #save your new branch to github
