@@ -36,6 +36,10 @@ The best practice is running Python style guide checker like a pylint - https://
 - `pylint <file>`
 
 # Push in rfateam2/rfa repository
+Make sure you did the changes in your branch. 
+`git status`
+
+`git log`
 
 `git add -all` # or - `git add <file>`
 
