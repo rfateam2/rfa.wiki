@@ -20,11 +20,11 @@ nothing to commit, working directory clean
 
 `git branch -r` #list of all remote branches
 
-origin/HEAD -> origin/master
+  origin/HEAD -> origin/master
 
-origin/master
+  origin/korvinca
 
-origin/korvinca
+  origin/master
 
 `git checkout -b your_slack_nickname` #create new local branch based on master. Switched to a new branch your_slack_nickname
 
