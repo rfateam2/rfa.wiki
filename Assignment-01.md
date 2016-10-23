@@ -21,3 +21,4 @@ A.3 Function will return the handler to the log file by calling log=getLog() A.4
 2.A.4 Don't forget about timestamps in logfiles. 
 
 Maybe it is a good idea to write a separate function, called "getCurTime()"?.... Just an idea ;)
+
