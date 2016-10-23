@@ -17,10 +17,12 @@ On branch master
 Your branch is up-to-date with 'origin/master'.
 nothing to commit, working directory clean
 
-`git branch -r` #list all remote branches
+`git branch -r` #list of all remote branches
 
 origin/HEAD -> origin/master
+
 origin/master
+
 origin/korvinca
 
 `git checkout -b your_slack_nickname` #create new local branch based on master. Switched to a new branch your_slack_nickname
