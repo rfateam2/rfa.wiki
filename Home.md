@@ -6,8 +6,11 @@
 - On your Ubuntu with LiClipce
   - go to ~/workspace or other dir there your projects are placed
   - run code below
+
 `git clone https://github.com/rfateam2/rfa.git` #clone repository
+
 `cd rfa`
+
 `git status` #get status
 
 On branch master
@@ -26,11 +29,11 @@ origin/korvinca
 You can add this dir in LiClipce and past yor changes in files, delete or create new dir/files 
 The best practice is running Python style guide checker like a pylint - https://www.pylint.org  or pep8 - https://pypi.python.org/pypi/pep8
 - install pylint
-- pylint <file>
+- `pylint <file>`
 
 # Push in rfateam2/rfa repository
 
-git add -all # or - git add <file>
-git commit -m “message in commit” 
-git push origin your_slack_nickname
+`git add -all` # or - `git add <file>`
+`git commit -m “message in commit”` 
+`git push origin your_slack_nickname`
 `git push origin your_slack_nickname` #save your new branch to github
