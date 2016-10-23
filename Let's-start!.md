@@ -26,8 +26,9 @@ origin/korvinca
 `git checkout -b your_slack_nickname` #create new local branch based on master. Switched to a new branch your_slack_nickname
 
 # Make changes in your code. 
-You can add this dir in LiClipce and past yor changes in files, delete or create new dir/files 
-The best practice is running Python style guide checker like a pylint - https://www.pylint.org  or pep8 - https://pypi.python.org/pypi/pep8
+You can add this dir in LiClipce and past yor changes in files, delete or create new dir/files.
+
+The best practice is running Python style guide checker like a pylint - https://www.pylint.org  or pep8 - https://pypi.python.org/pypi/pep8 before do commit in repository
 - install pylint
 - `pylint <file>`
 
