@@ -19,12 +19,12 @@ _- создаем функцию getLocalEnv(prop_file)_
 
 * A.4 Function should check for possible errors and return int -1 in case something goes wrong
 
-**>     try:**
-**>         TODO**
-**>         return prop_set**
-**>     except OSError as err:**
-**>         qaprint(err) **
-**>         return -1**
+* try:
+*  TODO
+*  return prop_set
+* except OSError as err:
+*   qaprint(err)
+*   return -1
 
 * B. Refactor your existing code, taking advantage of log_dir value (result of A)
 
