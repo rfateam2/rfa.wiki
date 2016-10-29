@@ -64,8 +64,8 @@ _- создаем функцию getLocalEnv(prop_file)_
 * C. [NOT CODE ACTION] Copy and rename your testrun.txt (txt file) according to command-line parameter you're supplying  A.1 (ex: 42.txt)
 
 >     просто прерименовываем testrun.txt > 42.txt. Наверное хорошо бы написать сразу цикл для проверкиска .txt файлов в
->     определенной директории, создать лист с путями или дикшинари {#: path} и ранить все по порядку-, пр если один упал  
->     переходить к другому.  
+>     определенной директории, напримет test-suite, создать лист с путями или дикшинари {#: path} и ранить все по порядку
+>     но, если один упал переходить к другому.  
 
 ### 3. In rfaUtils.py:
 * A. Create a function ca **getTestCases**
@@ -93,7 +93,7 @@ For this example: proposed* names (keys) are: (discussion?) tcid|rest_URL|HTTP_m
 * !!!Create a separate list for names above, do not ard-code them in code itself, we will change it ofas we progress!!!
 
 >     ээээ ? наерное имеется ввиду прочитать все файлы тесткейстов [0-10000] и внести в BD значение в соотввующие столбцы и 
->     считывать тест кейсы из BD, вносить новые, удалять старые
+>     считывать тест кейсы из BD, вносить новые, удалять старые если есть
 
 * A.4 Function will return that dictionary upon call from rfaRunner, like "test_cases=getTestCases(tri(quotes omitting)
 
