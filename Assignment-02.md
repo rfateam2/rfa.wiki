@@ -82,10 +82,10 @@ _- создаем функцию getLocalEnv(prop_file)_
 
 * A.3 Function will create a dictionary of dictionaries: Text ple (testrun.txt)
 
->     Как я понял это будет на выходе for_test_case = {01: { rest_URL: "/auth/whoami" , HTTP_method: "getHTTP_RC_desired: 
->     200 , param_list: "username,password"} , 02: { rest_URL: "/auth/whoami" , HTTP_method: "get" , HRC_desired: 200 ,
->     param_list: "uame,password"} ,}
->     что-то говорилось про списки возможных ответов, типа для HTTP_method и HTTP_RC_desired. Можно подумать, но надо видео посмотреть
+> Как я понял это будет на выходе for_test_case = {01: { rest_URL: "/auth/whoami" , HTTP_method: "getHTTP_RC_desired: 
+> 200 , param_list: "username,password"} , 02: { rest_URL: "/auth/whoami" , HTTP_method: "get" , HRC_desired: 200 ,
+> param_list: "uame,password"} ,}
+> что-то говорилось про списки возможных ответов, типа для HTTP_method и HTTP_RC_desired. Можно подумать, но надо видео посмотреть
 
 ... 02|/auth/whoami|get|200|username ...
 
