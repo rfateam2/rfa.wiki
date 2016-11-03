@@ -21,11 +21,11 @@ _- создаем функцию getLocalEnv(prop_file)_
 
 * A.4 Function should check for possible errors and return int -1 in case something goes wrong
 
-* try:
-*    ...
-*     return prop_set
-* except OSError as err:
-*     return -1, err
+> try: (or "if/else")
+>    ...
+>     return prop_set
+> except OSError as err:
+>     return -1, err
 
 * B. Refactor your existing code, taking advantage of log_dir value (result of A)
 
