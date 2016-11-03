@@ -5,32 +5,35 @@ _- создаем функцию getLocalEnv(prop_file)_
 ***
 
 * A.1 Function will accept exactly one parameter (string): the name of **local.properties** file (hardcoded in rfaRunner)
->    _передаем в функцию путь к файлу /../../local.properties_
+> _передаем в функцию путь к файлу /../../local.properties_
 ***
 
 * A.2 Function will read the content of the file and will create a dictionary, where lvalue of the file becomes key and rvalue becomes a value 
 
->    разбираем файл пр стокам, и по "=", засовываем в слорварь формата 
->    prop_set = {log_dir: logs, test_server_URL: localhost, ... }_
+> разбираем файл пр стокам, и по "=", засовываем в слорварь формата
+
+> prop_set = {log_dir: logs, test_server_URL: localhost, ... }_
 
 * A.3 Function will return that dictionary
 
 > return prop_set dictionary
+
 > {'debug_mode': 0, 'test_server_URL': 'localhost', 'test_server_port': 80, 'test_db_port': 3306, 'db_pass': 'blah', 
+
 > 'db_user': 'blah', 'log_dir': 'logs', 'verbose_log_mode': 0}
 
 * A.4 Function should check for possible errors and return int -1 in case something goes wrong
 
 * try:
-*  TODO
-*  return prop_set
+* TODO
+* return prop_set
 * except OSError as err:
-*   qaprint(err)
-*   return -1
+* qaprint(err)
+* return -1
 
 * B. Refactor your existing code, taking advantage of log_dir value (result of A)
 
->  log = getLog(log_dir_name, arg_dict["file_name"])
+> log = getLog(log_dir_name, arg_dict["file_name"])
 
 ### 2. In the rfaRunner.py:
 * A. Implement processing of command-line arguments: (argv)
@@ -42,34 +45,55 @@ _- создаем функцию getLocalEnv(prop_file)_
 > нам его испрльзовать нельзя, но можно посмотреть как он себя ведет
 
 * A.1 accept --testrun=[0-10000] as a argument. (Ex: rfaRunner.py --testrun=42)
+
 > необходима проверка на вхождение в range(0,10001)
+
 * A.2 assign this argument as an int to trid variable (Ex: trid = 42)
+
 >     trid = 42 - приняли из --testrun=42 (+ проверки опять с -1 и выходом)
+
 * A.3 all command arguments should be tottttttaly case-blind (--testRun should be the same as --TEstRuN)
+
 > method .lower()
+
 * A.4 please do not use argv processing libraries for this exercise. I know there are plenty, yes.
+
 > На выходе из rfaUlils получаем словарь (в дальнейшем словарь будет рости) вида:
 > {'file_name': 'rfaRunner', '--testrun': '42'}
+
 * B. Take advantage of argv[0] - refactor existing getLog() (in rfaUtils.py) to accept exactly one argument (file name) and generate logs with that parameter in mind
+
 >     getLog(test_fileneme_path) - становится таким и принимает строку к файлу. Строкуп передаем из rfaRunner.py 
 >     test_fileneme_path = "путь к файлу 42.txt"
 >     getLog(test_fileneme_path).
-* C. [NOT CODE ACTION] Copy and rename your testrun.txt (txt file) according to command-line parameter you're supplying  A.1 (ex: 42.txt)
+
+* C. [NOT CODE ACTION] Copy and rename your testrun.txt (txt file) according to command-line parameter you're supplying  
+
+A.1 (ex: 42.txt)
+
 >     просто прерименовываем testrun.txt > 42.txt.
 
 ### 3. In rfaUtils.py:
+
 * A. Create a function ca **getTestCases**
+
 > def getTestCases(trid)
+
 * A.1 Function will accept exactly one argum- the test run id
+
 > test_cases = getTestCases(trid)
+
 * A.2 Function will read corresponding id.txt file (ex: getTestCases(trid) leads to open [].txt). yes. 42. 
 > берем 42 из A.2
+
 * A.3 Function will create a dictionary of dictionaries: Text ple (testrun.txt)
 ... 02|/auth/whoami|get|200|username ...
 
 For this example: proposed* names (keys) are: (discussion?) tcid|rest_URL|HTTP_method|HTTP_RC_desired|param_list
 * !!!Create a separate list for names above, do not ard-code them in code itself, we will change it ofas we progress!!!
+
 * A.4 Function will return that dictionary upon call from rfaRunner, like "test_cases=getTestCases(tri(quotes omitting)
+
 > return for_test_case
 > {1: {'param_list': ['username', 'password'], 'HTTP_method': 'post', 'rest_URL': '/auth/login', 'HTTP_RC_desired': 200}, > 2: {'param_list': ['username'], 'HTTP_method': 'get', 'rest_URL': '/auth/whoami', 'HTTP_RC_desired': 200}, 3: 
 > {'param_list': ['username', 'uuid=85e0be081f7e4c1b9234451fff6964c3'], 'HTTP_method': 'get', 'rest_URL': '/report/get', 
@@ -77,6 +101,7 @@ For this example: proposed* names (keys) are: (discussion?) tcid|rest_URL|HTTP_m
 > 'rest_URL': '/auth/logout', 'HTTP_RC_desired': 200}}
 
 * A.5 Function will return -1 in case of error and will try to explain the reason (Ex: "T estRun 42 is not found", "Cannot open 42.tile for reading")
+
 > провкрки везде на -1
 
 **************************************************************************************
