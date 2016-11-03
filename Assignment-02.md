@@ -11,13 +11,12 @@ _- создаем функцию getLocalEnv(prop_file)_
 * A.2 Function will read the content of the file and will create a dictionary, where lvalue of the file becomes key and rvalue becomes a value 
 
 > разбираем файл пр стокам, и по "=", засовываем в слорварь формата
-
-> prop_set = {log_dir: logs, test_server_URL: localhost, ... }_
+> prop_set = {log_dir: logs, test_server_URL: localhost, ... }
+> в зависимости от значения конвертируем в int
 
 * A.3 Function will return that dictionary
 
 > return prop_set dictionary
-
 > {'debug_mode': 0, 'test_server_URL': 'localhost', 'test_server_port': 80, 'test_db_port': 3306, 'db_pass': 'blah', 'db_user': 'blah', 'log_dir': 'logs', 'verbose_log_mode': 0}
 
 * A.4 Function should check for possible errors and return int -1 in case something goes wrong
@@ -106,8 +105,6 @@ For this example: proposed* names (keys) are: (discussion?) tcid|rest_URL|HTTP_m
 * 4. Please use qaprint exclusively for printing help, info and debug messages
 ************************************************************************************** 
 * 5. - and that will be given midterm as a.... Surprise!
-
->
 
 T-t-t-t-t-t-that's all, folks
 
