@@ -18,9 +18,7 @@ _- создаем функцию getLocalEnv(prop_file)_
 
 > return prop_set dictionary
 
-> {'debug_mode': 0, 'test_server_URL': 'localhost', 'test_server_port': 80, 'test_db_port': 3306, 'db_pass': 'blah', 
-
-> 'db_user': 'blah', 'log_dir': 'logs', 'verbose_log_mode': 0}
+> {'debug_mode': 0, 'test_server_URL': 'localhost', 'test_server_port': 80, 'test_db_port': 3306, 'db_pass': 'blah', 'db_user': 'blah', 'log_dir': 'logs', 'verbose_log_mode': 0}
 
 * A.4 Function should check for possible errors and return int -1 in case something goes wrong
 
