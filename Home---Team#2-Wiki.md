@@ -1,4 +1,4 @@
-# Welcome to the rfa Team#2 Wiki!
+## Welcome to the rfa Team#2 Wiki!
 
 ### How to get access to this repository:
 
