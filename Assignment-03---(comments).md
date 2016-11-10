@@ -20,6 +20,9 @@ Configure Bugzilla to use db "bugs" created above. NOTe: It is OK to use prepack
 4.2 On the Guest Ubuntu: install Dovecot
 
 ***
+http://www.xenlens.com/debian-wheezy-mail-server-postfix-dovecot-sasl-mysql-postfixadmin-roundcube-spamassassin-clamav-greylist-nginx-php5/
+
+***
 
 PLEASE: Save yourself a time, make a snapshot of your Guest machine in Virtual Box.
 
