@@ -2,6 +2,7 @@
 ***
 
 * run ifconfig in cli on VM > get local IP address
+* run: sudo apt-get install ssh openssh-server
 * setup ssh login from host to VM w/o authentication > http://www.linuxproblem.org/art_9.html
 * install MySql 5.6 as "sudo" > http://askubuntu.com/questions/422612/installing-mysql-5-6-using-ppa
 
