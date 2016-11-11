@@ -1,6 +1,8 @@
 1. On Guest Ubuntu: Install and configure MySql 5.6 (more details, why 5.6)
 ***
 
+* on VM run: sudo apt-get install virtualbox-guest-dkms
+* change network to bridge in VM settings
 * run ifconfig in cli on VM > get local IP address
 * run: sudo apt-get install ssh openssh-server
 * setup ssh login from host to VM w/o authentication > http://www.linuxproblem.org/art_9.html
