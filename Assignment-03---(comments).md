@@ -1,5 +1,6 @@
 1. On Guest Ubuntu: Install and configure MySql 5.6 (more details, why 5.6)
 ***
+
 * setup ssh login from host to VM > http://www.linuxproblem.org/art_9.html
 
 2. On the host OS: install mySql Workbench (it has to be able to connect to DB after we're done with 1)
