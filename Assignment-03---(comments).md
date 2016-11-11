@@ -3,6 +3,7 @@
 
 * run ifconfig in cli on VM > get local IP address
 * setup ssh login from host to VM w/o authentication > http://www.linuxproblem.org/art_9.html
+* install MySql 5.6 as "sudo" > http://askubuntu.com/questions/422612/installing-mysql-5-6-using-ppa
 
 2. On the host OS: install mySql Workbench (it has to be able to connect to DB after we're done with 1)
 
