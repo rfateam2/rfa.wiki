@@ -16,7 +16,9 @@
 
 3*. On Guest Ubuntu: Install Bugzilla and Testopia. Resolve all the perl libraries missing dependencies in the process. 
 
-* Bugzilla and Testopia > http://br1an6wp-br1an6.rhcloud.com/?p=53
+* Bugzilla > http://askubuntu.com/questions/61935/how-do-i-install-bugzilla (bugzilla 5.0.3)
+
+* Testopia > http://br1an6wp-br1an6.rhcloud.com/?p=53
 
 Configure Bugzilla to use db "bugs" created above. NOTe: It is OK to use prepackaged tarballs if you prefer.
 
