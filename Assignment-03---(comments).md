@@ -26,7 +26,7 @@
 
     https://bugzilla.readthedocs.io/en/5.0/installing/apache.html#apache
 
-* Testopia > http://br1an6wp-br1an6.rhcloud.com/?p=53
+* Testopia > https://github.com/bugzilla/extensions-Testopia
 
 Configure Bugzilla to use db "bugs" created above. NOTe: It is OK to use prepackaged tarballs if you prefer.
 
