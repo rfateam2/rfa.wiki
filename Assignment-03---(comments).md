@@ -16,8 +16,12 @@
 
 3*. On Guest Ubuntu: Install Bugzilla and Testopia. Resolve all the perl libraries missing dependencies in the process. 
 
-* Bugzilla  (bugzilla 5.0.3) > 
+* Bugzilla  (bugzilla 5.0.3)
+
+***
+
     http://askubuntu.com/questions/61935/how-do-i-install-bugzilla
+
     https://bugzilla.readthedocs.io/en/5.0/installing/linux.html
 
 * Testopia > http://br1an6wp-br1an6.rhcloud.com/?p=53
