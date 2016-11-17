@@ -6,7 +6,7 @@
 	>127.0.0.1 localhost vm vm.localrfa.com localrfa.com
 	sudo nano /etc/hostname
 	>vm
-	ifconfig # get VM IP
+	ifconfig # get _vm_ip_ IP adress
 	sudo apt-get install ssh openssh-server openssl
 	sudo reboot
 
