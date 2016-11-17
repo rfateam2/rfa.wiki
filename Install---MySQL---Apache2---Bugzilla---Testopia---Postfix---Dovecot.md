@@ -144,6 +144,6 @@
 	sudo apt-get install thunderbird
 	>add two mail accounts admin, bugs >> https://gist.github.com/raelgc/6031274
 	> send the email from user admin@localrfa.com to bugs@localrfa.com
-	> regster user bugs@localrfa.com in bugzilla, get email.
+	> regster user bugs@localrfa.com in bugzilla, get email in thunderbird.
 
 ###Вариант 2. Postfix+Dovecot
