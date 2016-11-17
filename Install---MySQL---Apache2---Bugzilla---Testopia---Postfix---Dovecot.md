@@ -66,6 +66,7 @@
 
 ##Скрипт для установки bugzilla 4.2 + tesctopia 2.4. В принципн для bugzilla 5 + tesctopia 3 тоже самое, только testopia ставится из git repository, и немного больше гемороя с копированием. Все делается на VM в terminal с установленным mysql, bd=bugs, user=bugs, pass=123
 
+	#На Host в ssh сессии подключенной к VM "ssh admin@vm.localrfa.com"(или в терминале на VM):
 	sudo apt-get install apache2
 	cd Downloads/
 	wget https://ftp.mozilla.org/pub/mozilla.org/webtools/bugzilla-4.4.12.tar.gz
@@ -108,6 +109,7 @@
 
 ##Phpmyadmin для управления mysql через browser. Ставиться в 4 строки с установленным apache2
 
+	#На Host в ssh сессии подключенной к VM "ssh admin@vm.localrfa.com"(или в терминале на VM):
 	sudo apt-get install phpmyadmin apache2-utils
 	# provide password for mysql root user and for admin user on phpmyadmin
 	sudo nano /etc/apache2/apache2.conf
@@ -126,10 +128,8 @@
 ###Вариант 1. Local Postfix
 
 	#Create snapshot VM
-	Create a new user on VM with name "bugs" and with some password
-	sudo nano /etc/hosts
-	#add or chache to your "vm vm.localrfa.com localrfa.com"
-	>127.0.0.1 localhost vm vm.localrfa.com localrfa.com
+	Create a new user on VM with name "bugs" and with password "password"
+	#На Host в ssh сессии подключенной к VM "ssh admin@vm.localrfa.com"(или в терминале на VM):
 	sudo apt-get install postfix
 	>Local only
 	>localrfa.com
@@ -142,6 +142,8 @@
 	sudo service postfix reload
 	sudo postmap /etc/postfix/virtual
 	sudo apt-get install thunderbird
-	>add two mail accounts admin, bugs
+	>add two mail accounts admin, bugs >> https://gist.github.com/raelgc/6031274
+	> send the email from user admin@localrfa.com to bugs@localrfa.com
+	> regster user bugs@localrfa.com in bugzilla, get email.
 
 ###Вариант 2. Postfix+Dovecot
