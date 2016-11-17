@@ -16,6 +16,8 @@
 	sudo nano /etc/hosts
 	>_vm_ip_ vm.localrfa.com localrfa.com
 	ssh admin@vm.localrfa.com
+        >yes
+        >password for user admin "password"
 
 ### на Host (Windows)
 
@@ -25,10 +27,12 @@
 	>_vm_ip_ vm.localrfa.com localrfa.com
 	Install putty. In putty in ssh session
 	ssh admin@vm.localrfa.com
+        >yes
+        >password for user admin "password"
 
 ##MySQL
 
-	#На Host в ssh сессии (или в терминале на VM):
+	#На Host в ssh сессии подключенной к VM "ssh admin@vm.localrfa.com"(или в терминале на VM):
 	sudo apt-get install nmap # network tool
 	nmap localhost # no 3306 expected, no mysql yet
 	sudo add-apt-repository 'deb http://ppa.launchpad.net/ondrej/mysql-5.6/ubuntu precise main’ # add repository
