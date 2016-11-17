@@ -119,6 +119,9 @@
 	Та-дам! Рулитье MySQL через WEB UI
 
 ##Mail server
+
+Если нужно отправлять почту (email) из bugzilla с локальным юзером и получать ее локально на VM то достаточно установить postfix по скрипту ниже и читая параллельно  https://gist.github.com/raelgc/6031274 что бы понимать что делаешь
+
 ###Вариант 1. Local Postfix
 
 	#Create snapshot VM
