@@ -72,7 +72,6 @@
 	tar zxvf bugzilla-4.4.12.tar.gz
 	cd /var/www/
 	sudo mv ~/Downloads/bugzilla-4.4.12 ./bugzilla
-	sudo chown -R www-data:www-data bugzilla
 	sudo su
 	cd bugzilla/
 	perl install-module.pl --all
