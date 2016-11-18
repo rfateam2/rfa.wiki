@@ -35,7 +35,7 @@
 	#На Host в ssh сессии подключенной к VM "ssh admin@vm.localrfa.com"(или в терминале на VM):
 	sudo apt-get install nmap # network tool
 	nmap localhost # no 3306 expected, no mysql yet
-	sudo add-apt-repository 'deb http://ppa.launchpad.net/ondrej/mysql-5.6/ubuntu precise main’ # add repository
+	sudo add-apt-repository 'deb http://ppa.launchpad.net/ondrej/mysql-5.6/ubuntu precise main' # add repository
 	sudo apt-get update #update links
 	sudo apt-get install mysql-server-5.6 #install mysql 5.6
 	mysql --version # get mysql version, test
