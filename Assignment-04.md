@@ -18,7 +18,9 @@ Function will accept a connection and return a cursor, if success (-1 if not suc
 
 ### 1.4 Create function buildURL()
 
-Function to accept list of string and build URL-looking string, returning it if success. (-1 blah blah blah) Exam ple:
+Function to accept list of string and build URL-looking string, returning it if success. (-1 blah blah blah) 
+
+Exam ple:
 
 Local test server is string 0: "myhost.com"
 
@@ -34,7 +36,9 @@ Note that we've put a "/" in string. BUT ONLY if it isn't there already (hint: c
 
 This function is to take URL (as string), HTTP Method (as string), and parameters (as dictionary)
 
-This function is to make HTTP request to URL provided and return a Response as is. (-1 blah blah blah) Inside of it, make a multiple code blocks for different HTTP methods: GET, POST, HEAD, DELETE, OPTIONS Exam ple:
+This function is to make HTTP request to URL provided and return a Response as is. (-1 blah blah blah) 
+
+Inside of it, make a multiple code blocks for different HTTP methods: GET, POST, HEAD, DELETE, OPTIONS Exam ple:
 
 if method == 'POST':
 
@@ -48,7 +52,9 @@ NOTE: Please do NOT use Python URLlib etc for this. Python module "Requests" - i
 
 ### 1.6 Create function getHttpResponseCode()
 
-This function is to take a Response object and indicator (string or int) and returns a response code (or it's string representation) Exam ple:
+This function is to take a Response object and indicator (string or int) and returns a response code (or it's string representation) 
+
+Exam ple:
 
 response = getHttpResponse(URL, 'GET , dict)
 
@@ -61,8 +67,6 @@ So, in first case our code is '404', but in second case it is 404
 ### 1.7 Create function checkEnv()
 Write no implementation to it, but make it return True
 
-
 ***
-
 
 Create a new python module, called mytest.py and write all test code (calls etc) for these functions there Use a mySQL DB and local apache server for all
